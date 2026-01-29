@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: eb42197288f0c61298952d0913a1fdff
+      size: 712
+    outs:
+    - path: download/binding_affinity.parquet
+      hash: md5
+      md5: 9aedd0633a72c05807b6124d4d68f59a
+      size: 227593647
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/binding_affinity.parquet
+      hash: md5
+      md5: 9aedd0633a72c05807b6124d4d68f59a
+      size: 227593647
+    - path: stages/02_build.py
+      hash: md5
+      md5: 09cfaf55088efe925fd0f29b534fa5e2
+      size: 1434
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: e35fd6439f62af0e5e6726ddebb428ac
+      size: 200764624

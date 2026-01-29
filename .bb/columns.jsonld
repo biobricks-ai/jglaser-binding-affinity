@@ -1,0 +1,35 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "so": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string of the ligand",
+      "dataType": "string"
+    },
+    {
+      "name": "seq",
+      "@type": "so:SO_0000104",
+      "description": "Protein amino acid sequence",
+      "dataType": "string"
+    },
+    {
+      "name": "neg_log10_affinity_M",
+      "@type": "obo:BAO_0000040",
+      "description": "Negative log10 of the binding affinity in Molar (pKd, pKi, or pIC50)",
+      "unitCode": "unitless",
+      "measurementTechnique": "Experimental Binding Assay"
+    },
+    {
+      "name": "affinity_uM",
+      "@type": "obo:BAO_0000040",
+      "description": "Binding affinity in micromolar",
+      "unitCode": "uM"
+    }
+  ]
+}

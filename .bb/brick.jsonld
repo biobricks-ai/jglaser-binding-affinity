@@ -1,0 +1,25 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "jglaser-binding-affinity",
+  "description": "A large-scale dataset containing 1.9 million unique protein-ligand pairs with experimentally determined binding affinities, aggregated from ChEMBL, BindingDB, and PDBBind.",
+  "keywords": ["binding affinity", "protein-ligand", "drug discovery", "chemistry"],
+  "license": "https://huggingface.co/datasets/jglaser/binding_affinity",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "Binding Assays",
+  "variableMeasured": ["Binding Affinity", "SMILES", "Protein Sequence"]
+}

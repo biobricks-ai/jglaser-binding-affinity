@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "Protein-Ligand Binding Affinity Dataset (J. Glaser)",
+  "url": "https://huggingface.co/datasets/jglaser/binding_affinity",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "Hugging Face",
+  "license": "See source URL",
+  "citation": "Glaser, J. et al."
+}
