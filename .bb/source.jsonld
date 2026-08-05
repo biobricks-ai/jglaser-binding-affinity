@@ -1,10 +1,53 @@
 {
-  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
-  "@type": "DataDownload",
-  "name": "Protein-Ligand Binding Affinity Dataset (J. Glaser)",
-  "url": "https://huggingface.co/datasets/jglaser/binding_affinity",
-  "dateAccessed": "2026-01-29",
-  "dcterms:source": "Hugging Face",
-  "license": "See source URL",
-  "citation": "Glaser, J. et al."
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/jglaser-binding-affinity",
+  "dcterms:title": "Protein-Ligand Binding Affinity Dataset (jglaser/binding_affinity, Hugging Face)",
+  "dcterms:description": "A BioBricks brick packaging the jglaser/binding_affinity dataset from Hugging Face (data/all.parquet), ~1.9 million unique protein-ligand pairs with experimentally determined binding affinities (pKd/pKi/pIC50, SMILES, protein sequence). Per the dataset card the data is aggregated from BindingDB, PDBbind-cn, BindingMOAD and BioLIP. The Hugging Face dataset card carries no explicit license tag.",
+  "dcterms:license": {
+    "@id": "https://huggingface.co/datasets/jglaser/binding_affinity",
+    "dcterms:title": "No license stated on the Hugging Face dataset card (aggregate license undetermined)"
+  },
+  "dcterms:creator": "J. Glaser et al.",
+  "dcterms:publisher": "Hugging Face (dataset jglaser/binding_affinity)",
+  "dcterms:identifier": "https://huggingface.co/datasets/jglaser/binding_affinity",
+  "biobricks:licenseName": "No license stated on HF card; aggregated from restrictive sources (PDBbind/BindingMOAD/BioLIP)",
+  "biobricks:licenseClass": "unknown",
+  "biobricks:merckCommercialUse": "prohibited",
+  "biobricks:licenseEvidence": [
+    {
+      "source": ".bb/source.jsonld (repo)",
+      "quote": "\"name\": \"Protein-Ligand Binding Affinity Dataset (J. Glaser)\", \"url\": \"https://huggingface.co/datasets/jglaser/binding_affinity\", ... \"license\": \"See source URL\"",
+      "confidence": "high"
+    },
+    {
+      "source": "https://huggingface.co/datasets/jglaser/binding_affinity",
+      "quote": "No explicit license tag or license statement is visible in the dataset card or metadata. The dataset aggregates from BindingDB, PDBbind-cn, BindingMOAD and BioLIP; the card provides download/preprocessing instructions for each source but does not state a governing license.",
+      "confidence": "medium"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by the BioBricks licensing-provenance annotation agent (Claude, slice items[942:948]). The Hugging Face dataset jglaser/binding_affinity carries no license tag (the repo's own .bb/source.jsonld records the license as 'See source URL', and the repo's .bb/license.jsonld GUESSES CC BY 4.0 with the caveat 'Aggregated from multiple sources. Check individual sources ... for specific license terms if used commercially' - that guess is not supported by any statement on the dataset card). The dataset is an aggregation of BindingDB, PDBbind (PDBbind-cn), BindingMOAD and BioLIP; PDBbind, BindingMOAD and BioLIP are distributed for academic/non-commercial use and restrict commercial redistribution. The aggregate license is genuinely undetermined (no tag on the card), so the class is 'unknown'; and because at least one component (PDBbind, and also BindingMOAD/BioLIP) restricts commercial reuse, commercial use is conservatively marked prohibited. HUMAN REVIEW REQUIRED: verify the current license on each component source and on the Hugging Face card before any commercial use; do not rely on the repo's CC BY 4.0 guess.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://huggingface.co/datasets/jglaser/binding_affinity",
+      "dcterms:title": "jglaser/binding_affinity (protein-ligand binding affinity, aggregated)",
+      "dcterms:license": {
+        "@id": "https://huggingface.co/datasets/jglaser/binding_affinity",
+        "dcterms:title": "No license stated on the Hugging Face dataset card"
+      },
+      "dcat:downloadURL": "https://huggingface.co/datasets/jglaser/binding_affinity/resolve/main/data/all.parquet",
+      "dcat:landingPage": "https://huggingface.co/datasets/jglaser/binding_affinity",
+      "dcterms:publisher": "Hugging Face"
+    }
+  ],
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks licensing-provenance annotation agent (Claude, slice items[942:948])",
+    "prov:endedAtTime": {
+      "@type": "xsd:dateTime",
+      "@value": "2026-08-05T00:00:00Z"
+    }
+  }
 }
